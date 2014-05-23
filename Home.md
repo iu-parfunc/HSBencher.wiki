@@ -9,9 +9,9 @@ HSBencher works well with using systems like Jenkins to launch benchmark jobs on
 ## Backends
 
   * [[DribbleBackend]] -- a simple backend for outputting to a local CSV file.
-  * FusionTableBackend -- Upload data to a Google Fusion Table.
+  * [[FusionTableBackend]] -- Upload data to a Google Fusion Table.
      Corresponds to module HSBencher.Backend.Fusion, package hsbencher-fusion.
-  * 
+  * [[BigQueryBackend]] -- This doesn't exist yet, but is planned for [Tableau](http://www.tableausoftware.com/) integration.
 
 ## Build Methods
 
