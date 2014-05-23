@@ -5,6 +5,8 @@ Go to the [Google API Console](https://console.developers.google.com/project), c
 This is where things get a bit confusing, because what we are using Fusion tables for here is not the standard use case (e.g. for an Android App or website to gain access).
 
  * Click "APIs & auth"
- * Click "Credentials"
+ * Click "Credentials", and you will see something like:
+
+[[img/google_api_console1.png]]
 
 
