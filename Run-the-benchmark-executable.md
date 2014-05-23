@@ -41,5 +41,7 @@ Note that plugin-specific sections will vary.  Backend plugins are statically co
 
 ## A run with Fusion table upload
 
+After you [[Create your own Fusion table]], then you are ready to upload data to that table.
+
 
 
