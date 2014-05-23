@@ -6,6 +6,13 @@ The goal of HSBencher is to run a bunch of benchmarks, each as a single process 
 
 HSBencher works well with using systems like Jenkins to launch benchmark jobs on many machines, while relying on HSBencher to aggregate the benchmark data back to a single place.
 
+# How to use existing HSBencher-equipped benchmark suites.
+
+ * [[Create your own Fusion table]]
+ * [[Build the benchmark harness executable]] (e.g. `run-benchmarks.hs`)
+
+# How to develop `run-benchmarks.hs` scripts
+
 ## Backends
 
   * [[DribbleBackend]] -- a simple backend for outputting to a local CSV file.
@@ -15,8 +22,6 @@ HSBencher works well with using systems like Jenkins to launch benchmark jobs on
 
 ## Build Methods
 
-  * CustomBuildMethod_HowTo 
-  * BuiltInBuildMethods -- rudimentary cabal, ghc, and make `BuildMethod`s
-
-
+  * [[BuiltInBuildMethods]] -- rudimentary cabal, ghc, and make `BuildMethod`s that ship with the core `hsbencher` package.
+  * [[CustomBuildMethod_HowTo]] --
 
