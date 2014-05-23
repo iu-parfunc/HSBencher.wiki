@@ -7,6 +7,6 @@ This is where things get a bit confusing, because what we are using Fusion table
  * Click "APIs & auth"
  * Click "Credentials", and you will see something like:
 
-[[img/google_api_console1.png]]
+[[img/google_api_console1.png|frame|alt=Empty Google API Credentials]]
 
 
