@@ -13,6 +13,7 @@ Currently, adding an HSBencher script to a project requires writing Haskell code
 
  * [[Create your own Fusion table]]
  * [[Build the benchmark harness executable]] (e.g. `run-benchmarks.hs`)
+ * [[Run the benchmark executable]]
 
 ## How to write `run-benchmarks.hs`
 
