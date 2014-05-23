@@ -1,4 +1,4 @@
-Welcome to the HSBencher wiki!
+# HSBencher - a system for distributed benchmarking and data aggregation
 
 HSBencher is a benchmarking harness and benchmark data management system written in Haskell.  [It can be installed from Hackage](http://hackage.haskell.org/package/hsbencher).
 
