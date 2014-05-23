@@ -35,4 +35,11 @@ Dribble plugin loaded.
 
 Note that plugin-specific sections will vary.  Backend plugins are statically compiled into the benchmark executable (as determined by `run-benchmarks.cabal` and `run-benchmarks.hs`).  In the future we might support dynamic loading of plugins, but we don't currently (e.g. v1.8).
 
+## The simplest run
+
+    ./run-benchmarks.sh
+
+## A run with Fusion table upload
+
+
 
