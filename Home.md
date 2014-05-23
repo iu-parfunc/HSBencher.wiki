@@ -4,7 +4,7 @@ HSBencher is a benchmarking harness written in Haskell and designed to aggregate
 
 The goal of HSBencher is to run a bunch of benchmarks, each as a single process and as the only thing running on a machine, and then repeat this process, varying across a parameter space.  Properties of these runs (e.g. time elapsed) are recorded and then stored in some kind of database (see "backends" below), where they can be retrieved.
 
-HSBencher works well with using systems like Jenkins to launch benchmark jobs on many machines, while relying on HSBencher to aggregate the benchmark data back to a single place.
+HSBencher works well with using systems like [Jenkins](http://jenkins-ci.org/) to launch benchmark jobs on many machines, while relying on HSBencher to aggregate the benchmark data back to a single place.
 
 # How to use existing HSBencher-equipped benchmark suites.
 
