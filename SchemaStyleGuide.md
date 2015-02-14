@@ -2,7 +2,7 @@ Once you've figured out how to upload data to the fusion table of your choice, t
 
 However, before thinking about what any of these fields mean, you must know two things:
 
- * __HSBencher runs multiple trials per row it actually uploads__ - thus each row represents a "complete benchmark result" not an individual program execution.
+ * __HSBencher runs multiple trials per row of data it uploads__ - thus each row represents a "complete benchmark result" not an individual program execution.
  * __HSBencher has way too many builtin fields__ -- Early versions of hsbencher did not have the ability to extend the schema with custom fields on a per-project basis, so the builtin set became very bloated.  By and large these extra columns are harmless and you can hide them in the fusion table view, and not bother downloading them when you fetch data.  This bloated set of builtins remains in there as of version 1.20, but the plan is to deprecate them and then cut that set way down in a 2.0 release.
 
 ## A note on multiple trials per benchmark
