@@ -76,6 +76,12 @@ These fields are not part of the core, but they are automatically added when upl
 
 ## Naming tips
 
+Inevitably you will be mixing many different variations an parameters for your benchmarks.  Here are the guidelines that we (in the parfunc group at IU) follow when naming benchmarks:
+
+ * Use a lowercase, hyphen separated name for PROGNAME and VARIANT.
+  - e.g. "map-insert" might be the benchmark for inserting in a map, and "skiplist" or "binary-tree" might be the VARIANT.
+
+
 
 ## Version control tips
 
