@@ -41,7 +41,12 @@ These represent what was measured from the benchmark run, across one or more tri
 
  * `MEDIANTIME_PRODUCTIVITY` - this is fraction of time (0.0-1.0) spent in the mutator as opposed to in garbage collection.  It is gathered automatically by an HSBencher harness for Cabal or GHC-based benchmark runs.  This particular value corresponds to the MEDIANTIME RUN.  The name is thus redundant and could just be "PRODUCTIVITY", because the default is for scalar values to correspond
 
+ * `MEDIANTIME_ALLOCRATE`, `MEDIANTIME_MEMFOOTPRINT` - these are already deprecated, and store the allocation rate and the high-watermark memory footprint, in bytes/sec and bytes.
+ * `ALLJITTIMES` - deprecated: this stores JIT compilation times, if any across all trials.
+
  * `RETRIES` - this measures how many times the benchmark had to be rerun if it crashed or failed to run successfully.  
+
+
 
 #### Third, fields carrying metadata about the benchmark environment
 
