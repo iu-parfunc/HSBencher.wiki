@@ -46,8 +46,6 @@ These represent what was measured from the benchmark run, across one or more tri
 
  * `RETRIES` - this measures how many times the benchmark had to be rerun if it crashed or failed to run successfully.  
 
-
-
 #### Third, fields carrying metadata about the benchmark environment
 
  * `HOSTNAME` - what machine it ran on.  Note: usually its best to make this the same name irrespective of which node in a supercomputer something runs on.  Also, override the default choice so you get something reasonable rather than node names like "n001" which may actually be non-unique between different supercomputers.
@@ -66,6 +64,15 @@ Finally, some of these benchmark-environment fields require the HSBencher harnes
  * `LSPCI` - output of the `lspci` command to see what peripherals (including GPUs) were attached to the system at the time the data set was recorded.
  * `WHO` - the output of the `who` command.  This is a sanity check that no one else was logged into the benchmark machine, which *should* have been doing nothing but running benchmarks at the time data was gathered.
 
+#### Fourth, `hsbencher-fusion-upload-criterion` extras
+
+These fields are not part of the core, but they are automatically added when uploading a criterion report.  All of them (and MEDIANTIME) are calculated by Criterion's normal linear regression methodology.  That is, the represent the expected marginal cost of adding one more iteration of the (possibly very short) benchmark:
+
+ * `BYTES_ALLOC` - bytes allocated per iteration of the benchmark
+ * `BYTES_COPIED` - expected bytes copied by the garbage collector for each additional invocation of the
+ * `CPUTIME` - in uploaded Criterion data, `MEDIANTIME` is real time in seconds.  Whereas this represents CPU time in seconds.  In parallel benchmarks it may be greater than real time.
+ * `CYCLES` - this compensates for clock frequency differences between machines and lists the actual number of cycles per iteration.
+ * `NUMGC` - expected number of garbage collections for each iteration of the benchmark.  Typically much smaller than 1.0.
 
 ## Naming tips
 
@@ -73,4 +80,3 @@ Finally, some of these benchmark-environment fields require the HSBencher harnes
 ## Version control tips
 
 Always run your benchmarks from the same git module.  Everything should be included in there or be a submodule.  
-
