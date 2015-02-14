@@ -96,6 +96,6 @@ Always run your benchmarks from the same git repository.  Everything should be i
 This is helpful because:
 
  * You can set up Jenkins to run benchmarks every time you push to the benchmark repository.
- * `GIT_DEPTH` becomes consistent and meaningful - This is a measurement of how many commits deep a given revision is.  It is thus similar to mercurials notion of revision number and is a quick and handy way to communicate the vintage of a result or a cutoff point for a certain breaking change to your teammates.
+ * `GIT_DEPTH` becomes consistent and meaningful - This is a measurement of how many commits deep a given revision is.  It is thus similar to mercurials notion of revision number and is a quick and handy way to communicate the vintage of a result or a cutoff point for a certain breaking change to your teammates.  Use it.
 
 
