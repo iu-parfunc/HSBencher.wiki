@@ -5,6 +5,8 @@ However, before thinking about what any of these fields mean, you must know two 
  * __HSBencher runs multiple trials per row it actually uploads__ - thus each row represents a "complete benchmark result" not an individual program execution.
  * __HSBencher has way too many builtin fields__ -- Early versions of hsbencher did not have the ability to extend the schema with custom fields on a per-project basis, so the builtin set became very bloated.  By and large these extra columns are harmless and you can hide them in the fusion table view, and not bother downloading them when you fetch data.  This bloated set of builtins remains in there as of version 1.20, but the plan is to deprecate them and then cut that set way down in a 2.0 release.
 
+## A note on multiple trials per benchmark
+
 Because of the multiple-trials setup, one can reasonably ask of any field "which trial did this correspond to", for which the answer is:
 
  1. constant: many fields like `PROGNAME` are constant across trials.
@@ -13,7 +15,7 @@ Because of the multiple-trials setup, one can reasonably ask of any field "which
 
 If you have any problems with this (admittedly inflexible) scheme, the quickest fix is just to run with TRIALS=1 and run multiple rounds of complete the benchmark suite.  Then do the aggregation of trials yourself later on.
 
-# Intended use of core fields
+## Intended use of core fields
 
 Here are some of the core fields and what they are used for.  First, the independent variables:
 
@@ -31,10 +33,10 @@ Then dependent variables:
  * RETRIES -- this measures how many times the benchmark had to be rerun if it crashed or failed to run succesfully.
 
 
-# Naming tips
+## Naming tips
 
 
-# Version control tips
+## Version control tips
 
 Always run your benchmarks from the same git module.  Everything should be included in there or be a submodule.  
 
