@@ -15,7 +15,7 @@ Because of the multiple-trials setup, one can reasonably ask of any field "which
 
 If you have any problems with this (admittedly inflexible) scheme, the quickest fix is just to run with TRIALS=1 and run multiple rounds of complete the benchmark suite.  Then do the aggregation of trials yourself later on.
 
-#### Aside: why did you end up with this scheme?
+#### Aside: why did you end up with this take-only-the-median scheme?
 
 You could ask why we don't just always accumulate all data from all trials.  Why not either use the TRIALS=1 approach or make all fields accumulating like `ALLTIMES`?
 
