@@ -55,6 +55,8 @@ These represent what was measured from the benchmark run, across one or more tri
  * `BENCH_VERSION` - often unused: a place to track which version of the benchmark suite itself was used.  This would then provide a notion of which benchmark results are comparable.  `GIT_DEPTH` should provide a conservative approximation to this 
  * `BENCH_FILE` - often unused: which file contained the benchmarks?  When we had standalone text files rather than executable HSBencher harnesses, we would typically keep files like "benchlist_server.txt" and "benchlist_desktop.txt".
 
+ * `GIT_DEPTH`, `GIT_HASH`, `GIT_BRANCH` - HSBencher will try to call the "git" command on the system to ascertain these qualities of the repository its being run from.  (This has not been properly generalized across multiple version control systems.  But it's recommended that you simply reuse these fields if you are including analogous information about your alternative version control system.)  See below notes on version control tips.
+
 Finally, some of these benchmark-environment fields require the HSBencher harness to run several additional system commands and they also can add a lot of data to *every row* of uploaded benchmark data.  Thus most of them are only populated if you explicitly ask the HSBencher to do so.  And some of them are only spottily supported / supported on some platforms (mainly Linux):
 
  * `UNAME` - the HSBencher harness stores the output of `uname -a` to record a little something about the benchmark machine the data came from.
