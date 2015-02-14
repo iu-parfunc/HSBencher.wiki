@@ -50,7 +50,17 @@ These represent what was measured from the benchmark run, across one or more tri
  * `CI_BUILD_ID` - a place to put the build ID used by the continuous integration system (e.g. Jenkins) which launched the job in the first place.  This is useful for tracking down the build logs that correspond to a given benchmark result.
 
  * `BENCH_VERSION` - often unused: a place to track which version of the benchmark suite itself was used.  This would then provide a notion of which benchmark results are comparable.  `GIT_DEPTH` should provide a conservative approximation to this 
- * `BENCH_FILE` - 
+ * `BENCH_FILE` - often unused: which file contained the benchmarks?  When we had standalone text files rather than executable HSBencher harnesses, we would typically keep files like "benchlist_server.txt" and "benchlist_desktop.txt".
+
+Finally, some of these benchmark-environment fields require the HSBencher harness to run several additional system commands and they also can add a lot of data to *every row* of uploaded benchmark data.  Thus most of them are only populated if you explicitly ask the HSBencher to do so.  And some of them are only spottily supported / supported on some platforms (mainly Linux):
+
+ * `UNAME` - the HSBencher harness stores the output of `uname -a` to record a little something about the benchmark machine the data came from.
+ * `PROCESSOR` - the exact (CPU or GPU) chip model that the benchmark result was taken from
+ * `TOPOLOGY` - often unused: this is used to record the NUMA topology of the machine, e.g. as produced by `lstopo`.
+ * `ETC_ISSUE` - the contents of the `/etc/issue` file which usually indicates which operating system the machine was running (on Linux.)
+ * `LSPCI` - output of the `lspci` command to see what peripherals (including GPUs) were attached to the system at the time the data set was recorded.
+ * `WHO` - the output of the `who` command.  This is a sanity check that no one else was logged into the benchmark machine, which *should* have been doing nothing but running benchmarks at the time data was gathered.
+
 
 ## Naming tips
 
