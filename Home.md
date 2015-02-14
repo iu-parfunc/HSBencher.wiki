@@ -38,7 +38,11 @@ Currently, adding an HSBencher script to a project requires writing Haskell code
 
 ## How to write `run-benchmarks.hs`
 
+<UNDER CONSTRUCTION>
+
 ### Backends
+
+Backends are plugins, possibly provided by other packages, that can be added to an HSBencher harness to upload the data to a particular destination.  We mainly use the Fusion Table backend as of 2014/2015.
 
   * [[DribbleBackend]] -- a simple backend for outputting to a local CSV file.
   * [[FusionTableBackend]] -- Upload data to a Google Fusion Table.
@@ -47,6 +51,11 @@ Currently, adding an HSBencher script to a project requires writing Haskell code
 
 ### Build Methods
 
-  * [[BuiltInBuildMethods]] -- rudimentary cabal, ghc, and make `BuildMethod`s that ship with the core `hsbencher` package.
-  * [[CustomBuildMethod_HowTo]] --
+Build methods are Haskell objects that tell the benchmark Harness *how* to compile and run a particular kind of benchmark, i.e. one that uses a particular build system.
+
+  * [[BuiltInBuildMethods]] -- rudimentary cabal, ghc, and make `BuildMethod`s that ship with the core `hsbencher` package.  Note that there are many ways to use GHC, cabal, and make, so each of these built-in build methods establishes some particular conventions.
+  * [[CustomBuildMethod_HowTo]] -- you can always add custom `BuildMethod`s for a project, and we often do
+
+If you are interested in contributing build methods for common build systems like Maven or Scala's sbt, please let us know.
+
 
