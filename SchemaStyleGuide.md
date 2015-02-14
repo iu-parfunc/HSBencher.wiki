@@ -80,7 +80,11 @@ Inevitably you will be mixing many different variations an parameters for your b
 
  * Use a lowercase, hyphen separated name for PROGNAME and VARIANT.
   - e.g. "map-insert" might be the benchmark for inserting in a map, and "skiplist" or "binary-tree" might be the VARIANT.
+  - both name and variant might need to be compound symbols of several of these fields.  Keeping them simple and short helps when they end up as filenames on the disk for different plots.
 
+ * `ARGS` can contain a big list of command line arguments, but it's easier for plotting if it contains just a single number.  Often this is the input size.  Keep THREADS separate.
+
+ * RUNTIME_FLAGS is seemingly redundant with `ARGS`
 
 
 ## Version control tips
