@@ -4,7 +4,7 @@ The HSBencher suite of tools are written in Haskell and designed to run and aggr
 
  * Benchmark-running (`hsbencher` pkg)
  * Benchmark data uploading (`hsbencher-fusion`,`hsbencher-codespeed`)
- * Benhcmark data fetching and plotting (`hsbencher-tool`,`hsbencher-graph`)
+ * Benchmark data fetching and plotting (`hsbencher-tool`,`hsbencher-graph`)
 
 Most use cases break down into (1) those which use HSBencher as a harness to run benchmarks, and (2) those which run benchmarks by some other means, but use HSBencher to upload the data post-facto to a fusion table and enable using the rest of the HSBencher tools.
 
