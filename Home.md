@@ -19,7 +19,7 @@ In this scenario, the user creates a benchmark suite which after each benchmarki
 
 Both commands should be run in the git repository that contains the benchmarks just ran, and on the machine that ran them.  Because the above files (especially Criterion reports) do not contain complete metadata about the benchmarking environment, these upload commands harvest that data from the current machine and the current directory before uploading, so they must be run in the right place.
 
-In both cases, it is good to read about the [[HSBencherSchemaStyleGuide]] to see a recommended way to use the different columns in the benchmark data schema.
+In both cases, it is good to read about the [[SchemaStyleGuide]] to see a recommended way to use the different columns in the benchmark data schema.
 
 # Case 2: Running benchmarks with HSBencher Harnesses
 
