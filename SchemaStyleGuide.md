@@ -4,7 +4,7 @@ Once you've figured out how to upload data to the fusion table of your choice, t
 
 Here are some of the core fields.  First, the independent variables:
 
- * PROGNAME,ARGS -- generally benchmarks with the same name and arguments are *comparable* in the sense that they compute the same thing / do the same amount of work, albeit possibly in different ways.
+ * `PROGNAME`, `ARGS` -- generally benchmarks with the same name and arguments are *comparable* in the sense that they compute the same thing / do the same amount of work, albeit possibly in different ways.
 
  * VARIANT, THREADS, RUNTIME_FLAGS, COMPILE_FLAGS, ENV_VARS -- these describe exactly which implementation strategy was used to run the benchmark.  Generally looking at different settings for these is what you want to plot when analyzing a given benchmark.
 
